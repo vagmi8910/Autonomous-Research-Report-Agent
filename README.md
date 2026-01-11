@@ -1,1 +1,1 @@
-### End to End Project Agentic AI Chatbots
+### An agentic AI system built using LangGraph, LangChain, and Streamlit that autonomously plans research, generates tool-safe search queries, gathers web evidence, writes structured reports, evaluates quality, and exports results as a PDF.
